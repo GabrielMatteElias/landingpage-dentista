@@ -1,0 +1,525 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import FloatingWhatsApp from "../components/FloatingWhatsApp.astro";
+import { clinic, whatsappUrl } from "../data/clinic";
+const faqs = [
+  [
+    "Clareamento dental causa sensibilidade?",
+    "Algumas pessoas podem sentir sensibilidade transitória. Na avaliação, ajustamos a técnica e a frequência ao seu histórico para priorizar conforto.",
+  ],
+  [
+    "Quanto tempo dura o resultado?",
+    "A durabilidade varia conforme hábitos e cuidados individuais. Orientamos uma rotina de manutenção para preservar a luminosidade do sorriso.",
+  ],
+  [
+    "Qualquer pessoa pode fazer clareamento?",
+    "O tratamento começa com uma avaliação clínica. Ela confirma se o clareamento é indicado e permite cuidar de qualquer necessidade antes do procedimento.",
+  ],
+  [
+    "O resultado fica natural?",
+    "Sim. O planejamento busca uma tonalidade compatível com seus traços e objetivos, sem padronizar sorrisos.",
+  ],
+];
+---
+
+<BaseLayout>
+  <Header />
+  <main id="inicio">
+    <section class="overflow-hidden border-b border-[#e8e1d7]">
+      <div
+        class="wrap grid items-center gap-10 py-12 md:grid-cols-[1.05fr_.95fr] md:py-20"
+      >
+        <div class="reveal">
+          <p class="eyebrow mb-5">Clareamento dental · Porto Alegre</p><h1
+            class="title max-w-[680px]"
+          >
+            Transforme seu sorriso. <em class="text-[#977b50]"
+              >Transforme sua confiança.</em>
+          </h1><p class="mt-6 max-w-xl text-lg leading-relaxed text-[#625d55]">
+            Clareamento dental personalizado para quem busca um sorriso mais
+            branco, harmônico e natural.
+          </p><div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a class="btn" href={whatsappUrl} target="_blank" rel="noreferrer"
+              >Quero transformar meu sorriso <span>→</span></a
+            ><a class="btn btn-light" href="#tratamento"
+              >Conhecer o tratamento</a>
+          </div><p class="mt-5 text-xs text-[#777169]">
+            Atendimento com hora marcada em Moinhos de Vento.
+          </p>
+        </div><div class="relative mx-auto w-full max-w-md md:max-w-none">
+          <div class="absolute -inset-4 rounded-[2rem] bg-[#e9dfd0]"></div><img
+            class="relative aspect-[4/5] w-full rounded-[1.5rem] object-cover"
+            src={clinic.images.hero}
+            alt="Mulher sorrindo em retrato com luz natural"
+            width="1300"
+            height="1625"
+            fetchpriority="high"
+          /><div
+            class="absolute bottom-5 left-5 rounded-2xl bg-[#fdfbf8]/95 px-4 py-3 text-sm shadow-sm"
+          >
+            <b class="block font-serif text-lg">Estética com critério</b><span
+              class="text-[#6c665d]">Naturalidade em cada escolha.</span>
+          </div>
+        </div>
+      </div><div
+        class="wrap grid grid-cols-2 border-x border-[#e8e1d7] sm:grid-cols-4"
+      >
+        <div
+          class="border-b border-r border-[#e8e1d7] p-5 text-sm sm:border-b-0"
+        >
+          Atendimento<br /><b>personalizado</b>
+        </div><div
+          class="border-b border-r border-[#e8e1d7] p-5 text-sm sm:border-b-0"
+        >
+          Tecnologia e<br /><b>segurança</b>
+        </div><div class="border-r border-[#e8e1d7] p-5 text-sm">
+          Resultados<br /><b>naturais</b>
+        </div><div class="p-5 text-sm">
+          Profissional<br /><b>especializada</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap grid gap-10 md:grid-cols-[.8fr_1.2fr]">
+        <p class="eyebrow">Quando o sorriso deixa de acompanhar você</p><div>
+          <h2 class="title text-[clamp(2rem,4vw,3.5rem)]">
+            Seu sorriso também pode ser a sua melhor primeira impressão.
+          </h2><p class="mt-6 max-w-2xl text-lg leading-relaxed text-[#625d55]">
+            Manchas, dentes amarelados ou a insegurança nas fotos podem fazer
+            você se conter. O clareamento profissional devolve luminosidade com
+            uma abordagem cuidadosa e compatível com a sua aparência.
+          </p><div class="mt-8 flex flex-wrap gap-2">
+            {
+              [
+                "Dentes amarelados",
+                "Manchas",
+                "Insegurança em fotos",
+                "Mais leveza ao sorrir",
+              ].map((x) => (
+                <span class="rounded-full border border-[#d8d0c5] px-4 py-2 text-sm">
+                  {x}
+                </span>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tratamento" class="section soft">
+      <div class="wrap grid items-center gap-9 lg:grid-cols-2">
+        <img
+          class="aspect-[5/4] w-full rounded-[1.5rem] object-cover"
+          src={clinic.images.treatment}
+          alt="Consultório odontológico com equipamento de clareamento"
+          width="1100"
+          height="880"
+          loading="lazy"
+        /><div>
+          <p class="eyebrow mb-5">O tratamento principal</p><h2
+            class="title text-[clamp(2rem,4vw,3.8rem)]"
+          >
+            Clareamento dental pensado para o seu sorriso.
+          </h2><p class="mt-5 leading-relaxed text-[#625d55]">
+            Da avaliação ao acompanhamento, cada etapa considera seu objetivo,
+            saúde bucal e rotina. Sem receitas prontas — apenas um planejamento
+            preciso para um resultado luminoso e natural.
+          </p><ul class="my-7 space-y-3 text-sm leading-relaxed">
+            <li>✦ Avaliação personalizada e transparente</li><li>
+              ✦ Técnica adaptada às suas necessidades
+            </li><li>✦ Acompanhamento profissional e conforto</li>
+          </ul><a
+            class="btn"
+            href={whatsappUrl}
+            target="_blank"
+            rel="noreferrer">Quero saber mais <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section overflow-hidden">
+      <div class="wrap">
+        <div class="mb-10 max-w-2xl">
+          <p class="eyebrow mb-4">Resultados com sutileza</p><h2
+            class="title text-[clamp(2rem,4vw,3.5rem)]"
+          >
+            Mais luminosidade. A mesma expressão que é sua.
+          </h2><p class="mt-4 text-[#625d55]">
+            Arraste para comparar uma demonstração visual de evolução gradual e
+            natural.
+          </p>
+        </div><div
+          class="before-after relative mx-auto max-w-4xl overflow-hidden rounded-[1.5rem] bg-[#e9dfd0]"
+          data-before-after
+        >
+          <img
+            class="block aspect-[16/9] w-full object-cover"
+            src={clinic.images.after}
+              style="width:100vw;max-width:none"
+
+            alt="Demonstração de sorriso após clareamento dental"
+            width="900"
+            height="506"
+            loading="lazy"
+          /><div
+            class="absolute inset-y-0 left-0 w-1/2 overflow-hidden"
+            data-before
+          >
+            <img
+              class="h-full max-w-none w-auto object-cover"
+              style="width:100vw;max-width:none"
+              src={clinic.images.before}
+              alt="Demonstração de sorriso antes do clareamento dental"
+              width="900"
+              height="506"
+              loading="lazy"
+            />
+          </div><input
+            class="absolute inset-0 h-full w-full cursor-ew-resize opacity-0"
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            aria-label="Comparar antes e depois"
+            data-range
+          /><div
+            class="pointer-events-none absolute inset-y-0 left-1/2 w-px bg-white"
+            data-divider
+          >
+            <span
+              class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white px-3 py-2 text-xs text-[#292824] shadow"
+              >↔</span>
+          </div><span
+            class="absolute left-4 top-4 rounded-full bg-black/45 px-3 py-1 text-xs text-white"
+            >Antes</span
+          ><span
+            class="absolute right-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs"
+            >Depois</span>
+        </div><p class="mt-3 text-center text-xs text-[#777169]">
+          Imagem demonstrativa para apresentação comercial. Resultados variam
+          conforme avaliação individual.
+        </p>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="wrap">
+        <div class="max-w-xl">
+          <p class="eyebrow mb-4">Por que escolher o profissional</p><h2
+            class="title text-[clamp(2rem,4vw,3.5rem)]"
+          >
+            Beleza que respeita o seu sorriso.
+          </h2>
+        </div><div
+          class="mt-10 grid gap-px overflow-hidden rounded-2xl border border-[#ded6ca] bg-[#ded6ca] sm:grid-cols-2 lg:grid-cols-3"
+        >
+          {
+            [
+              ["01", "Sorriso mais iluminado"],
+              ["02", "Aparência mais saudável"],
+              ["03", "Mais confiança para sorrir"],
+              ["04", "Tratamento personalizado"],
+              ["05", "Acompanhamento profissional"],
+              ["06", "Resultado natural"],
+            ].map(([n, t]) => (
+              <div class="bg-[#fdfbf8] p-6">
+                <>
+                  <span class="text-xs text-[#977b50]">{n}</span>
+                  <h3 class="mt-7 font-serif text-xl font-normal">{t}</h3>
+                </>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <p class="eyebrow mb-4">Uma jornada simples</p><h2
+          class="title max-w-2xl text-[clamp(2rem,4vw,3.5rem)]"
+        >
+          Do primeiro contato ao sorriso que você quer mostrar.
+        </h2><ol class="mt-12 grid gap-8 md:grid-cols-3">
+          {
+            [
+              [
+                "01",
+                "Avaliação",
+                "Entendemos seu sorriso, sua história e seus objetivos.",
+              ],
+              [
+                "02",
+                "Planejamento",
+                "Definimos a abordagem mais adequada para você.",
+              ],
+              [
+                "03",
+                "Transformação",
+                "Realizamos o procedimento com acompanhamento profissional.",
+              ],
+            ].map(([n, t, d]) => (
+              <li class="border-t border-[#bda77f] pt-5">
+                <>
+                  <span class="font-serif text-4xl text-[#b09a70]">{n}</span>
+                  <h3 class="mt-8 font-serif text-2xl font-normal">{t}</h3>
+                  <p class="mt-3 leading-relaxed text-[#625d55]">{d}</p>
+                </>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    <section id="dra-marina" class="section soft">
+      <div class="wrap grid items-center gap-9 md:grid-cols-2">
+        <div class="order-2 md:order-1">
+          <p class="eyebrow mb-5">Sua especialista</p><h2
+            class="title text-[clamp(2rem,4vw,3.8rem)]"
+          >
+            Dra. Marina Almeida
+          </h2><p class="mt-2 text-[#866d47]">
+            Dentista Estética · CRO-RS 00000
+          </p><p class="mt-6 max-w-xl leading-relaxed text-[#625d55]">
+            Com atuação dedicada à odontologia estética, Marina acredita que um
+            sorriso bonito não precisa parecer construído. Seu trabalho parte da
+            escuta, de um olhar técnico e de escolhas que preservam a identidade
+            de cada paciente.
+          </p><p class="mt-4 max-w-xl leading-relaxed text-[#625d55]">
+            Especialização e formação são apresentadas aqui como campos fáceis
+            de personalizar para a profissional responsável pela clínica.
+          </p><a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noreferrer"
+            class="mt-7 inline-flex border-b border-[#292824] pb-1 text-sm font-semibold"
+            >Conhecer a abordagem da Dra. Marina →</a>
+        </div><img
+          class="order-1 aspect-[4/5] w-full rounded-[1.5rem] object-cover md:order-2"
+          src={clinic.images.dentist}
+          alt="Retrato profissional da Dra. Marina Almeida"
+          width="1000"
+          height="1250"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="flex flex-col justify-between gap-5 sm:flex-row">
+          <div>
+            <p class="eyebrow mb-4">Experiências reais, nomes fictícios</p><h2
+              class="title text-[clamp(2rem,4vw,3.5rem)]"
+            >
+              O que muda quando você volta a sorrir com leveza.
+            </h2>
+          </div><span class="text-[#b39864]">★★★★★</span>
+        </div><div class="mt-10 grid gap-5 md:grid-cols-3">
+          {
+            clinic.testimonials.map(([name, quote]) => (
+              <figure class="rounded-2xl border border-[#e4ddd3] p-7">
+                <>
+                  <div class="text-sm text-[#b39864]">★★★★★</div>
+                  <blockquote class="mt-5 font-serif text-xl leading-snug">
+                    “{quote}”
+                  </blockquote>
+                  <figcaption class="mt-6 text-sm font-semibold">
+                    {name}
+                  </figcaption>
+                </>
+              </figure>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="wrap grid gap-10 lg:grid-cols-[.85fr_1.15fr]">
+        <div>
+          <p class="eyebrow mb-4">A experiência Almeida</p><h2
+            class="title text-[clamp(2rem,4vw,3.5rem)]"
+          >
+            Tudo ao redor do seu cuidado foi pensado para desacelerar.
+          </h2>
+        </div><div class="grid gap-4 sm:grid-cols-2">
+          {
+            [
+              [
+                "Atendimento individualizado",
+                "Tempo para ouvir, orientar e construir escolhas bem informadas.",
+              ],
+              [
+                "Estrutura confortável",
+                "Um ambiente sereno, discreto e feito para você se sentir à vontade.",
+              ],
+              [
+                "Tecnologia odontológica",
+                "Recursos precisos que apoiam segurança e previsibilidade.",
+              ],
+              [
+                "Planejamento personalizado",
+                "Estética guiada pelo equilíbrio do seu rosto e do seu sorriso.",
+              ],
+            ].map(([t, d]) => (
+              <article class="border-t border-[#d1c5b2] py-5">
+                <>
+                  <h3 class="font-serif text-xl">{t}</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-[#625d55]">{d}</p>
+                </>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <p class="eyebrow mb-4">Além do clareamento</p><h2
+          class="title text-[clamp(2rem,4vw,3.5rem)]"
+        >
+          Cuidado estético em todas as possibilidades do seu sorriso.
+        </h2><div class="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          {
+            clinic.services.map((service, i) => (
+              <article
+                class:list={[
+                  "rounded-2xl border p-5",
+                  i === 0
+                    ? "border-[#a98d60] bg-[#f1e9dc]"
+                    : "border-[#e4ddd3]",
+                ]}
+              >
+                <h3 class="mt-8 font-serif text-xl">{service}</h3>
+                {i === 0 && (
+                  <p class="mt-2 text-sm text-[#625d55]">
+                    Tratamento em destaque
+                  </p>
+                )}
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="wrap grid gap-10 lg:grid-cols-[.85fr_1.15fr]">
+        <div>
+          <p class="eyebrow mb-4">Dúvidas frequentes</p><h2
+            class="title text-[clamp(2rem,4vw,3.5rem)]"
+          >
+            Informação clara antes de qualquer decisão.
+          </h2>
+        </div><div>
+          {
+            faqs.map(([q, a]) => (
+              <details class="group border-b border-[#d8d0c5] py-5">
+                <>
+                  <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl">
+                    <>
+                      <span>{q}</span>
+                      <span class="font-sans text-lg transition group-open:rotate-45">
+                        +
+                      </span>
+                    </>
+                  </summary>
+                  <p class="max-w-xl pt-4 leading-relaxed text-[#625d55]">
+                    {a}
+                  </p>
+                </>
+              </details>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section id="localizacao" class="section">
+      <div
+        class="wrap grid gap-9 rounded-[1.5rem] bg-[#292824] p-7 text-[#fdfbf8] md:grid-cols-2 md:p-12"
+      >
+        <div>
+          <p class="eyebrow mb-4 text-[#d8c19a]">Visite a clínica</p><h2
+            class="title text-[clamp(2rem,4vw,3.5rem)]"
+          >
+            Um endereço para cuidar do seu sorriso com calma.
+          </h2><a
+            class="btn mt-8 bg-[#d8c19a] text-[#292824] hover:bg-[#ead9bc]"
+            href={clinic.mapsUrl}
+            target="_blank"
+            rel="noreferrer">Ver localização no Google Maps →</a>
+        </div><address class="not-italic leading-relaxed text-[#ded8cf]">
+          <b class="block font-serif text-2xl font-normal text-white"
+            >{clinic.clinic}</b
+          ><p class="mt-5">{clinic.address}</p><p class="mt-5">
+            <b class="text-white">Segunda a sexta</b><br />9h às 18h · Com hora
+            marcada
+          </p><a
+            class="mt-5 block text-white underline underline-offset-4"
+            href={whatsappUrl}
+            target="_blank"
+            rel="noreferrer">WhatsApp {clinic.displayPhone}</a>
+        </address>
+      </div>
+    </section>
+
+    <section class="section bg-[#e7dac7] text-center">
+      <div class="wrap max-w-3xl">
+        <p class="eyebrow mb-5">Seu próximo passo</p><h2 class="title">
+          Pronto para transformar seu sorriso?
+        </h2><p
+          class="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-[#625d55]"
+        >
+          Agende uma avaliação e descubra o tratamento mais indicado para você.
+        </p><a
+          class="btn mt-8"
+          href={whatsappUrl}
+          target="_blank"
+          rel="noreferrer">Quero transformar meu sorriso <span>→</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-[#292824] py-10 text-sm text-[#d9d3ca]">
+    <div class="wrap grid gap-7 md:grid-cols-3">
+      <div>
+        <p class="font-serif text-xl text-white">{clinic.dentist}</p><p
+          class="mt-1"
+        >
+          {clinic.clinic}
+        </p>
+      </div><div>
+        <p>{clinic.address}</p><a
+          class="mt-2 block"
+          href={whatsappUrl}
+          target="_blank"
+          rel="noreferrer">{clinic.displayPhone}</a>
+      </div><div class="md:text-right">
+        <a href={clinic.instagram} target="_blank" rel="noreferrer">Instagram</a
+        ><a class="ml-5" href="#">Privacidade</a><p class="mt-4 text-xs">
+          © {new Date().getFullYear()}
+          {clinic.clinic}. Demonstração fictícia.
+        </p>
+      </div>
+    </div>
+  </footer>
+  <FloatingWhatsApp />
+  <script is:inline>
+    document.querySelectorAll("[data-before-after]").forEach((root) => {
+      const range = root.querySelector("[data-range]");
+      const before = root.querySelector("[data-before]");
+      const divider = root.querySelector("[data-divider]");
+      const update = () => {
+        before.style.width = range.value + "%";
+        divider.style.left = range.value + "%";
+      };
+      range.addEventListener("input", update);
+      update();
+    });
+  </script>
+</BaseLayout>

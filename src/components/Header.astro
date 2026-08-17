@@ -1,0 +1,4 @@
+---
+import { clinic, whatsappUrl } from '../data/clinic';
+---
+<header class="sticky top-0 z-40 border-b border-[#e8e1d7] bg-[#fdfbf8]/95 backdrop-blur"><div class="wrap flex h-[72px] items-center justify-between gap-4"><a href="#inicio" class="leading-tight"><span class="block font-serif text-lg">{clinic.dentist}</span><span class="block text-[9px] uppercase tracking-[.18em] text-[#866d47]">Odontologia estética</span></a><nav aria-label="Navegação principal" class="hidden items-center gap-6 text-sm text-[#5f5a52] md:flex"><a href="#tratamento">Tratamento</a><a href="#dra-marina">A especialista</a><a href="#localizacao">Localização</a></nav><a class="btn min-h-[42px] px-4 text-sm" href={whatsappUrl} target="_blank" rel="noreferrer">Agendar avaliação</a></div></header>

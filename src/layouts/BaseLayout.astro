@@ -1,0 +1,7 @@
+---
+import '../styles/global.css';
+import { clinic } from '../data/clinic';
+const { title = `${clinic.dentist} | Clareamento dental em Porto Alegre`, description = 'Clareamento dental personalizado em Moinhos de Vento, Porto Alegre. Atendimento estético, seguro e natural.' } = Astro.props;
+const schema = { '@context':'https://schema.org', '@type':'Dentist', name:clinic.clinic, url:'https://almeida-demo.com.br', telephone:clinic.displayPhone, address:{'@type':'PostalAddress',streetAddress:'Rua Padre Chagas, 000',addressLocality:'Porto Alegre',addressRegion:'RS',addressCountry:'BR'}, areaServed:'Porto Alegre', medicalSpecialty:'Cosmetic Dentistry' };
+---
+<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title}</title><meta name="description" content={description}/><link rel="canonical" href="https://almeida-demo.com.br/"/><meta name="robots" content="index,follow"/><meta property="og:type" content="website"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:locale" content="pt_BR"/><meta name="twitter:card" content="summary_large_image"/><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✦%3C/text%3E%3C/svg%3E"/><script type="application/ld+json" set:html={JSON.stringify(schema)} /></head><body><slot /></body></html>
